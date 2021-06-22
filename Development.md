@@ -1,2 +1,3 @@
 # Development
-## Plugins
+
+[Plugins](Development/Plugins)
